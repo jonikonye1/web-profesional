@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Biarkan kosong untuk konfigurasi standar
 };
 
 export default nextConfig;
